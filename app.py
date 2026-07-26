@@ -39,7 +39,7 @@ if 'adim' not in st.session_state:
 
 # --- ADIM 1: KARŞILAMA EKRANI ---
 if st.session_state.adim == 1:
-    st.title("Benimle date'e çıkar mısın sayın İrem Yaman?")
+    st.title("Benimle date'e çıkar mısın sayın İrem Yaman Hanımefendi Hazretleri?")
     
     st.write("")
     st.write("")
