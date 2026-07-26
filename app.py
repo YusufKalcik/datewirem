@@ -144,7 +144,7 @@ elif st.session_state.adim == 3:
     
     # 1. YEMEK SEÇİMİ VE ALT MENÜLERİ
     if etkinlik == "🍔 Yemek Yiyelim":
-        st.write("Ooo, açız demek! Ne yiyoruz? 😋​")
+        st.write("Aç ayı oynamaz diye boşuna dememişler, aferin aslkfjaslkjflak. Ne yiyelim? 😋​")
         yemek_turu = st.selectbox(
             "Yemek Tercihi:", 
             ["Seçimini yap...", "Burger 🍔", "Pizza 🍕", "Döner 🥙", "Tantuni 🌯", "Makarna 🍝", "Fark Etmez, Sen Seç 🤷‍♀️"]
@@ -165,7 +165,7 @@ elif st.session_state.adim == 3:
 
     # 2. KAHVE SEÇİMİ VE MEKANLARI
     elif etkinlik == "☕ Kahve İçelim":
-        st.write("Güzel bir kahve ve sohbet... Mekan neresi olsun?")
+        st.write("Ice Caramel Macchiato içmek istediğiniz yeri seçiniz lütfen!")
         mekan_secimi = st.selectbox(
             "Mekan Tercihi:", 
             ["Seçimini yap...", "Heffalump", "Belize", "Wise", "Milklaç", "Starbucks", "Fark Etmez, Sana Bırakıyorum 😎"]
@@ -212,7 +212,7 @@ elif st.session_state.adim == 3:
             ]
         )
         
-        ekstra_not = st.text_area("Bana iletmek istediğin özel bir notunuz var mı İrem Hanım? 📝", placeholder="Örn= Yusuf çok komiksin,harikasın,mükemmelsin, bayılıyorum sana gibi notlar güzel olurdu askjfhasjk")
+        ekstra_not = st.text_area("Bana iletmek istediğiniz özel bir notunuz var mı İrem Hanım? 📝", placeholder="Örn= Yusuf çok komiksin,harikasın,mükemmelsin, bayılıyorum sana gibi notlar güzel olurdu askjfhasjk")
         
         st.write("")
         if st.button("Seçimleri Onayla 🚀", type="primary"):
