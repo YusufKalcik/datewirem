@@ -249,4 +249,4 @@ elif st.session_state.adim == 4:
         st.warning(f"**💌 Senin Notun:** {st.session_state.ekstra_not}")
     
     st.write("")
-    st.error("Şimdi tek yapman gereken bu ekranı bana SS (Ekran Görüntüsü) atman çünkü bu site için database kurmadım ss atıverirsin canım uğraştırma beni skdljgsdklj o kadar site hazırladım sırf senle görüşebilmek için bak nasıl inanılmaz bi çocuğum ya maşallah di mi? Maşallah de çabuk nazar değmesin ve buluşmayı iptal edersen engel atarım sana haberin olsun tşk bb <3")
+    st.error("Şimdi tek yapman gereken bu ekranı bana SS (Ekran Görüntüsü) atman çünkü bu site için database kurmadım ss atıverirsin canım uğraştırma beni skdljgsdklj o kadar site hazırladım sırf senle görüşebilmek için bak nasıl inanılmaz bi çocuğum ya maşallah di mi? Maşallah de çabuk nazar değmesin ve burada seçip sonra buluşmayı falan iptal edersen engel atarım sana haberin olsun tşk bb <3")
