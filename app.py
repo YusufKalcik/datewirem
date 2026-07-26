@@ -4,7 +4,7 @@ import datetime
 
 # Sayfa Yapılandırması
 st.set_page_config(
-    page_title="Bir Sorum Var...",
+    page_title="Ajandanı kontrol eder misin, hangi gün boşsun?",
     page_icon="💌",
     layout="centered",
     initial_sidebar_state="collapsed"
@@ -44,7 +44,7 @@ if st.session_state.adim == 1:
     st.write("")
     st.write("")
     
-    st.markdown("<h4 style='text-align: center; color: #a3a8b8; font-weight: normal; margin-bottom: 30px;'>Harika bir planım var, sadece evet demen yeterli... 🌸</h4>", unsafe_allow_html=True)
+    st.markdown("<h4 style='text-align: center; color: #a3a8b8; font-weight: normal; margin-bottom: 30px;'>Benimle buluşmak zaten harika bir plan, detayları içeride sen halledersin... 😎</h4>", unsafe_allow_html=True)
     
     col1, col2 = st.columns(2)
     
